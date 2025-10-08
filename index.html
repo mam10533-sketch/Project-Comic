@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Comic Strip</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="text-center py-8" style="background-color: #BACD92;">
+        <h1 class="text-5xl font-bold" style="color: #75A47F;">Jack and the Cats</h1>
+        <p class="text-lg mt-2" style="color: #75A47F;">A Short Comic by Jihee, Maitha, Yara, and Mikaela</p>
+    </header>
+
+    <main>
+        <section class="scene" data-aos="fade-down" data-aos-duration="1000">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">The Beginning</h2>
+                <img src="Can&Cat.jpg" alt="Can and Cat" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg">Ginger lays peacefully with her yummy bowl of food.</p>
+            </div>
+        </section>
+
+        <section class="scene" data-aos="flip-left" data-aos-duration="1000">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">An Unexpected Meeting</h2>
+                <img src="Meet.jpg" alt="Meet" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg">Tuxedo who's extremely hungry stares at Ginger's food and plans to steal it for himself.</p>
+            </div>
+        </section>
+
+        <section class="scene" data-aos="fade-up" data-aos-duration="1000">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">Defense Mechanism</h2>
+                <img src="Block.png" alt="Block" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg">Ginger protects her food from Tuxedo.</p>
+            </div>
+        </section>
+
+        <section class="scene" data-aos="zoom-in" data-aos-duration="500">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">Rising Tensions</h2>
+                <img id="scene4-img" src="FireBackground.jpg" alt="Angry" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg mb-4">Things are starting to heat up...</p>
+                <p class="text-sm" style="color: #75A47F; opacity: 0.8;">Psst! Click the button below!</p>
+                <button id="scene4-btn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition duration-300 mt-2">
+                    Reveal Action
+                </button>
+            </div>
+        </section>
+
+        <section class="scene" data-aos="flip-right" data-aos-duration="1000">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">The Confrontation</h2>
+                <img src="Fight.jpg" alt="Fight" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg">A fight breaks out!</p>
+            </div>
+        </section>
+
+        <section class="scene" data-aos="fade-left" data-aos-duration="1000">
+            <div class="text-center p-8">
+                <h2 class="text-3xl font-bold mb-4">Peace at Last</h2>
+                <img id="scene6-img" src="JACK.png" alt="Peace" class="mx-auto rounded-lg shadow-lg mb-4 w-full max-w-2xl h-96 object-cover">
+                <p class="text-lg mb-4">Jack comes to the rescue with treats and creates peace!</p>
+                <button id="scene6-btn" class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                    Celebrate!
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

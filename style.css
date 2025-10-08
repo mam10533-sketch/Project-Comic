@@ -1,0 +1,23 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+    color: #75A47F; 
+}
+.scene {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scene:nth-child(odd) {
+    background-color: #FCFFE0;
+}
+
+.scene:nth-child(even) {
+    background-color: #BACD92;
+}
+
